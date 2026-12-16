@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+
+catalog.json*
+.warning
